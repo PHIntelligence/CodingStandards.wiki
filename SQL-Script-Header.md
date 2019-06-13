@@ -21,8 +21,8 @@
 ** Used by		: Any other objects that depend on this
 **
 ** Modification Log
-** Date						Editor				Description of Modification
-** 2019-05-10					first.last			Creation
+** Date				Editor				Description of Modification
+** 2019-05-10			first.last			Creation
 *************************************************************************************************************
 */
 /*
