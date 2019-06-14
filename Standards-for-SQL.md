@@ -20,7 +20,7 @@ WHERE		YEAR(PAT.CALL_DATE) = 2017
 ```
 
 - SQL keywords are always in upper case.
-- Column name aliases are written in PascalCase, and are assigned like ``ColumnAlias = OriginalColumnName``, do not use ``OriginalColumnName AS ColumnAlias``.
+- Column name aliases are written in [PascalCase](https://en.wikipedia.org/wiki/Camel_case), and are assigned like ``ColumnAlias = OriginalColumnName``, do not use ``OriginalColumnName AS ColumnAlias``.
 - The original column names should be lined up with tab characters as shown above.
 - Table aliases should be a three our four letter abbreviation in upper case, and spaced to align. This makes it easy to see which tables are being referenced and from which tables the columns are taken from.
 - The comma separator should be at the beginning of the line not the end. This makes it easier to comment out a single line when refining a query, e.g.:
