@@ -3,7 +3,7 @@
 Don't do this. This statement example below is difficult to read and inconsistent.
 ```sql
 select [CALL_T] as Call_type, COMPLAINT as Complaint, PATIENTS_AGE as Age, PATIENTS_SEX as sex, DistrictsCode, DistrictsName
-from dbo.patients a inner join  dbo.Postcodes b on b.Postcode = a.POSTCODE where YEAR(call_date) = 2017
+from dbo.patients a inner join  dbo.Postcodes b on b.Postcode=a.POSTCODE where YEAR(call_date)=2017
 ```
 
 Do this. This the same query as above written in a clearer way.
