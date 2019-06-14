@@ -19,7 +19,7 @@ INNER JOIN	dbo.Postcodes     PCD ON PCD.Postcode = PAT.P_CODE
 WHERE		YEAR(PAT.CALL_DATE) = 2017
 ```
 
-- SQL keywords are always in upper case.
+- [SQL keywords](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql) are always in upper case.
 - Column name aliases are written in [PascalCase](https://en.wikipedia.org/wiki/Camel_case), and are assigned like ``ColumnAlias = OriginalColumnName``, do not use ``OriginalColumnName AS ColumnAlias``.
 - The original column names should be lined up with tab characters as shown above.
 - Table aliases should be a three our four letter abbreviation in upper case, and spaced to align. This makes it easy to see which tables are being referenced and from which tables the columns are taken from.
