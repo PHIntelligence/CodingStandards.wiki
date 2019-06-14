@@ -9,7 +9,7 @@ from dbo.patients a inner join  dbo.Postcodes b on b.Postcode=a.POSTCODE where Y
 Do this. This the same query as above written in a clearer way.
 ```sql
 SELECT	        CallType	= PAT.CALL_T
-	       ,ChiefComlaint	= PAT.COMPLAINT
+	       ,ChiefComplaint	= PAT.COMPLAINT
 	       ,Age		= PAT.PATIENTS_AGE
 	       ,Sex		= PAT.PATIENTS_SEX
 	       ,DistrictCode	= PCD.DistrictsCode
@@ -26,7 +26,7 @@ WHERE		YEAR(PAT.CALL_DATE) = 2017
 - The comma separator should be at the beginning of the line not the end. This makes it easier to comment out a single line when refining a query, e.g.:
 ```sql
 SELECT		CallType	= PAT.CALL_T
-	       ,ChiefComlaint	= PAT.COMPLAINT
+	       ,ChiefComplaint	= PAT.COMPLAINT
 	       --,Age		= PAT.PATIENTS_AGE
 	       --,Sex		= PAT.PATIENTS_SEX
 	       ,DistrictCode	= PCD.DistrictsCode
