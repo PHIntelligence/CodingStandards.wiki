@@ -27,10 +27,10 @@ WHERE		YEAR(PAT.CALL_DATE) = 2017
 ```sql
 SELECT		CallType	= PAT.CALL_T
 	       ,ChiefComlaint	= PAT.COMPLAINT
-		--,Age		= PAT.PATIENTS_AGE
-		--,Sex		= PAT.PATIENTS_SEX
+	       --,Age		= PAT.PATIENTS_AGE
+	       --,Sex		= PAT.PATIENTS_SEX
 	       ,DistrictCode	= PCD.DistrictsCode
-	       ,DistrictName	= PCD.DistrictsName
+	       --,DistrictName	= PCD.DistrictsName
 FROM		dbo.patients	  PAT
 INNER JOIN	dbo.Postcodes     PCD ON PCD.Postcode = PAT.P_CODE
 WHERE		YEAR(PAT.CALL_DATE) = 2017
