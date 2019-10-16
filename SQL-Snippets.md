@@ -13,11 +13,6 @@ HAVING   COUNT(*) > 1
 
 ## Bulk Load from delimited text file
 ```sql
-IF OBJECT_ID('dbo.data') IS NOT NULL DROP TABLE dbo.data
-CREATE TABLE dbo.data(
-
-)
-GO
  BULK INSERT dbo.data
          FROM '\\ServerName\Folder\data.txt'
          WITH
