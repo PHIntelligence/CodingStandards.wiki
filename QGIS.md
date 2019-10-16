@@ -32,3 +32,8 @@ QSettings().setValue('core/Layout/searchPathsForTemplates', '//ServerName/Folder
 # Network settings
 QSettings().setValue('proxy/proxyEnabled', True)
 ```
+
+Batch file to perform the initial install:
+```bat
+xcopy //ServerName/Folder/Folder/StartUpMaster/startup.py C:\Users\%username%\AppData\Roaming\QGIS\QGIS3\ /Y 
+```
