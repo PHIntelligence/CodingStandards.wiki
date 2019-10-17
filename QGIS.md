@@ -5,6 +5,11 @@ print('\n'.join(QSettings().allKeys() ) )
 ```
 Copy the list into Excel to search for specific keys.
 
+To see what the current value of a key is:
+```python
+QSettings().value('browser/favourites')
+```
+
 ## Startup script example
 For QGIS 3.6, the script will be here: C:/Users/%username%/AppData/Roaming/QGIS/QGIS3/startup.py
 ```python
