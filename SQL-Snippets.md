@@ -25,7 +25,7 @@ HAVING   COUNT(*) > 1
 GO
 ```
 
-## Get a row count for tables without running a query
+## Get a row count for tables without the wait!
 ```sql
 SELECT		 SCM.name
 		,TAB.name
