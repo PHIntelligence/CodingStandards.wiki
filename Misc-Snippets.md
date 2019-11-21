@@ -1,7 +1,7 @@
 ### Use Windows PowerShell to perform a row count on a text or csv file (slow)
 
 ```powershell
-Get-Content filename.csv | Measure-Object
+Get-Content filename.csv | Measure-Object -line
 ```
 
 ### Use GitBash to perform a row count on a large text or csv file (fast)
