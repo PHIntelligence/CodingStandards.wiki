@@ -10,3 +10,7 @@ Get-Content filename.csv | Measure-Object
 wc -l filename.csv
 ```
 
+### The same thing using R
+```R
+read.table(pipe("C:\\Install Folder\\Rtools\\bin\\wc -l filename.csv"))[[1]]
+```
