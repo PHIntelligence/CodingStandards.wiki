@@ -42,3 +42,42 @@ Batch file to perform the initial install:
 ```bat
 xcopy //ServerName/Folder/Folder/StartUpMaster/startup.py C:\Users\%username%\AppData\Roaming\QGIS\QGIS3\ /Y 
 ```
+
+## QGIS Atlas
+Load the vector boundary layer for the atlas
+
+Create a new print layout
+
+Add the map to the layout
+
+Go to the Atlas Settings (right-most button on the top toolbar)
+
+Check "Generate an atlas"
+
+Choose the "Coverage layer" from the drop down
+
+Select the map item in the layout and in its Item Properties check "Controlled by Atlas"
+
+Now click the Atlas Preview button on the top toolbar
+
+## Style the layer so that only the selected boundary is shown in the atlas
+
+In the layer styling for the boundary layer, change the layer styling type to "Rule-based"
+
+This, by default, will style everything as the same style using a blank rule
+
+Edit the rule and enter in the "Filter" text box: `$id = @atlas_featureid `
+
+Set the style fill and stroke as desired.
+
+Go back to the print layout and cycle through the boundaries in the atlas preview.
+
+
+
+
+
+
+
+
+
+
