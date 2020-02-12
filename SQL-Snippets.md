@@ -36,3 +36,21 @@ INNER JOIN	sys.schemas			SCM  ON SCM.schema_id = TAB.schema_id
 WHERE		TAB.type_desc	= 'USER_TABLE'
 AND		TAB.name	= 'MyTableName'
 ```
+
+## Shrink the tempDB database
+```sql
+USE  tempdb
+GO
+
+DBCC FREEPROCCACHE
+DBCC SHRINKDATABASE (tempdb, 1) -- 1 is the target percentage
+
+-- check the filesize
+
+SELECT	 FilePath = physical_name
+	,FileSizeKB = (size * 8)
+FROM sys.database_files
+
+```
+
+
