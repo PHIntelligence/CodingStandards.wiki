@@ -74,11 +74,15 @@ Go back to the print layout and cycle through the boundaries in the atlas previe
 
 ## Make a point layer only show when it is related to the coverage layer
 
+Layer styling rule:
+
 `PCN =  @atlas_pagename `
 
 This assumes that the point layer, e.g., GPs, contains a column called PCN which can join to the names in the column being used for the atlas page name.
 
 ## Make a point layer only show when it is within the coverage layer
+
+Layer styling rule:
 
 `within(  $geometry ,  @atlas_geometry)`
 
