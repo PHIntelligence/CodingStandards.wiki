@@ -60,6 +60,12 @@ Select the map item in the layout and in its Item Properties check "Controlled b
 
 Now click the Atlas Preview button on the top toolbar
 
+## Make title text change to the name of the selected area from the coverage layer
+
+In a text box, use this expression:
+
+`[% @atlas_pagename %]`
+
 ## Style the layer so that only the selected boundary is shown in the atlas
 
 In the layer styling for the boundary layer, change the layer styling type to "Rule-based"
